@@ -1,0 +1,7 @@
+date,merchant,description,amount,category,tag
+2026-05-01,Payroll,Salary,3200,Income,direct-deposit
+2026-05-02,Rent,Monthly rent,-1800,Housing,ach
+2026-05-04,Whole Foods,Groceries,-82.40,Groceries,card
+2026-05-05,Uber,Ride to office,-24.15,Transport,card
+2026-05-09,Spotify,Monthly subscription,-11.99,Subscriptions,card
+2026-05-12,Freelance Client,Invoice payment,750,Income,deposit

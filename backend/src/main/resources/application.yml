@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: budgetbook
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/finance_tracker}
+    username: ${DB_USERNAME:finance}
+    password: ${DB_PASSWORD:finance}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:dev-secret-key-change-me-dev-secret-key-change-me}
+    expiration-minutes: ${JWT_EXPIRATION_MINUTES:1440}
+
+server:
+  port: ${PORT:8080}
